@@ -75,6 +75,8 @@ const PILOTS = [
   {dir:'chukuigeum', name:'축의금 단톡방', style:'단톡방 관전형 · 5만파 vs 10만파 투표판', title:'축의금 5만 vs 10만, 단톡방이 둘로 쪼개졌다'},
   {dir:'market', name:'동네장터 빌런 일지', style:'중고거래 앱 화면 드라마 · 한 화에 빌런 하나', title:'0원에 달라던 사람, 내 의자를 4만 5천에 팔고 있었다'},
   {dir:'review', name:'배달 리뷰 전쟁', style:'배달앱 리뷰 관리 화면 드라마 · 사장님 답글 사이다', title:'별점 1개 테러범, 리뷰 목록을 눌러 보니 건너편 가게 사장이었다'},
+  {dir:'jinsil', name:'진실을 말했는데 고소장이 왔다', style:'법과 현실 · 단톡방 + 법률카드 · 잘했다파 vs 선넘었다파', title:'돈 안 갚는 친구를 단톡에 폭로했더니 내가 고소당했다'},
+  {dir:'wallet', name:'주운 지갑, 사례금 얘기하면 진상?', style:'법과 현실 · 1:1 채팅 + 법률카드 · 청구한다파 vs 안 한다파', title:'250만 원 든 지갑 돌려줬더니 커피 한 잔'},
 ];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pad = n => String(n).padStart(2,'0');
@@ -104,7 +106,7 @@ html += `<section><div class="card">
   <p>댓글이 가장 많은 쪽으로 시즌 2를 만듭니다.</p>
   ${DRAMA.next.map(o => `<div class="opt"><p><b>${o.k}. ${esc(o.t)}</b></p><p>${esc(o.d)}</p></div>`).join('')}
   <div class="row"><a class="btn pri" href="${DRAMA.vote}" target="_blank" rel="noopener">🗳 투표·댓글 남기러 가기</a><button class="btn" onclick="go(0)">처음으로</button></div>
-  <p class="small">투표와 후기는 GitHub Discussions에 남깁니다(GitHub 계정 필요). 계정이 없으면 보내 준 분께 답장으로 알려 주세요.<br>등장인물·회사·앱·대화는 모두 가상입니다. 대본과 영상 제작에 AI 도구를 사용했고, 일부 장면에 AI 생성 이미지·영상이 들어 있습니다.</p>
+  <p class="small">투표와 후기는 GitHub Discussions에 남깁니다(GitHub 계정 필요). 계정이 없으면 보내 준 분께 답장으로 알려 주세요.<br>등장인물·회사·앱·대화는 모두 가상입니다. 법률카드는 조회일 기준 일반 정보이며 법률 자문이 아닙니다. 대본과 영상 제작에 AI 도구를 사용했고, 일부 장면에 AI 생성 이미지·영상이 들어 있습니다.</p>
 </div></section>`;
 html += `<section><div class="card">
   <div><span class="tag">새 파일럿</span><span class="tag">가상 인물</span></div>
